@@ -1,0 +1,20 @@
+octopus.ia - ponte "thumbs" (ChatGPT Images pelo Codex)
+=======================================================
+
+Gera as thumbs com o mesmo gerador de imagem do app do ChatGPT, usando a
+sua assinatura (sem chave de API). Gasta do limite do ChatGPT/Codex.
+
+Precisa:
+  npm i -g @openai/codex
+  codex login
+
+Ligar no Claude Code (uma vez):
+  claude mcp add thumbs --scope user -- python "C:\Users\VOCE\octopus-ia\pontes\thumbs\servidor_mcp.py"
+
+Uso no Claude Code:
+  "gera as 3 thumbs deste video"
+  -> o Claude estuda o vidIQ, escreve 3 prompts diferentes e chama gerar_thumbs.
+  -> arquivos em <pasta do video>\05-thumbs\ (thumb-a.png, thumb-b.png, ...)
+     e os prompts ficam em prompts.txt na mesma pasta.
+
+Cada thumb leva 1 a 2 minutos; as 3 saem juntas.

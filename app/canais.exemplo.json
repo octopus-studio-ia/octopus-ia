@@ -1,0 +1,101 @@
+[
+ {
+  "id": "canal1",
+  "nome": "Canal Um",
+  "sigla": "C1",
+  "skill_roteiro": "criacao-do-sucesso",
+  "skill_edicao": "editar-video-canal-um",
+  "foto": 0,
+  "edicao_so_claude": true,
+  "estilos": [
+   9,
+   22,
+   24
+  ],
+  "legenda_padrao": ""
+ },
+ {
+  "id": "canal2",
+  "nome": "Canal Dois",
+  "sigla": "C2",
+  "skill_roteiro": "",
+  "skill_edicao": "",
+  "foto": 0,
+  "legenda_padrao": "classic"
+ },
+ {
+  "id": "canal4",
+  "nome": "Canal Quatro",
+  "sigla": "C4",
+  "skill_roteiro": "",
+  "skill_edicao": "editar-video-documentario",
+  "foto": 0,
+  "estilos": [
+   23
+  ],
+  "estilo_fixo": "Estilo fixo do canal",
+  "nicho": "descreva aqui o nicho e o publico do canal",
+  "sujeito": "objeto",
+  "fases": [
+   "Diretor",
+   "Material",
+   "Momentos fortes",
+   "Crítico",
+   "Montagem"
+  ],
+  "tempo_padrao_min": [
+   5,
+   30,
+   45,
+   15,
+   20
+  ],
+  "fases_sonnet": [],
+  "fases_chrome": [],
+  "musicas": 5,
+  "gerador_musica": "Flow Music",
+  "legenda_padrao": "minimal"
+ },
+ {
+  "id": "canal3",
+  "nome": "Canal Três",
+  "sigla": "C3",
+  "skill_roteiro": "",
+  "skill_edicao": "editar-video-canal3",
+  "edicao_so_claude": true,
+  "estilo_fixo": "Estilo fixo do canal",
+  "nicho": "descreva aqui o nicho e o publico do canal",
+  "sujeito": "pessoa",
+  "fases": [
+   "Voz e palavras",
+   "Mapa e lista para você",
+   "Material",
+   "Montagem",
+   "Conferência"
+  ],
+  "tempo_padrao_min": [
+   8,
+   20,
+   45,
+   170,
+   15
+  ],
+  "fases_sonnet": [],
+  "fases_chrome": [
+   2
+  ],
+  "gerador_musica": "Flow Music",
+  "aceita_vertical": true,
+  "legenda_padrao": "",
+  "musica_banco": true,
+  "sem_reuso": true,
+  "pedidos": true,
+  "gifs": true,
+  "ia_mix_padrao": 0,
+  "ia_envato_padrao": 0,
+  "ia_flow_padrao": 0,
+  "estilos": [
+   40
+  ]
+ }
+]

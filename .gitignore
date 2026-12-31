@@ -1,0 +1,80 @@
+# dados pessoais e estado local (nunca publicar)
+app/config.json
+app/creditos.json
+app/historico_estilos.json
+app/usados/
+app/canais/
+pontes/flow/estado.json
+pontes/imagens-abertas/config.json
+pontes/imagens-abertas/ultima_busca.json
+videos/
+__pycache__/
+*.pyc
+venv/
+node_modules/
+# midia de bancos pagos (licenca nao permite redistribuir)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.zip
+
+# Pastas privadas do Octopus (nunca publicar)
+skills/
+skills-espelho/
+skills-*/
+thumbs-estudio/
+_arquivo-morto/
+_pesquisa/
+estilos-exemplos/
+amostras/
+amostras-modelos/
+biblioteca-footage/
+videos/
+roteiros-novos/
+sons/
+ferramentas/
+manuais/
+*.zip
+
+# Segredos e configuracoes locais
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+auth.json
+app/config.json
+app/creditos.json
+app/historico_estilos.json
+app/usados/
+app/canais/
+pontes/*/config.json
+pontes/*/estado.json
+pontes/*/ultima_busca.json
+*.bak
+*_antes*
+
+# Arquivos de uso local (gerados pelo app)
+app/canais.json
+*.tmp
+*.log
+desktop.ini
+Thumbs.db
+
+# Configuracoes privadas de agentes
+.claude/
+.codex/
+.mcp.json
+
+# Cache e previas
+pontes/imagens-abertas/_previas/
+pontes/imagens-abertas/_previas_video/
+__pycache__/
+
+# Certificados e credenciais adicionais
+*.p12
+*.pfx

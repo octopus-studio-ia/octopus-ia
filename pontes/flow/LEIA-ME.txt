@@ -1,0 +1,47 @@
+octopus.ia - Flow (extensao v1.3.1 + ponte para o Claude)
+=========================================================
+
+O QUE MUDOU NA EXTENSAO (v1.2.1 -> v1.3.1)
+1. Baixa sozinha: os downloads agora pedem explicitamente para NAO abrir a
+   janela "Salvar como". Se mesmo assim o Chrome perguntar, o painel avisa:
+   desligue "Perguntar onde salvar cada arquivo" em chrome://settings/downloads
+   (era a causa mais provavel de nao baixar sozinha e nao criar a pasta).
+2. Segundo plano: o debugger fica ligado durante a fila inteira e faz o Flow
+   se comportar como aba ativa, mesmo atras de outras guias. Enquanto roda,
+   aparece a barra "Flow Imagens esta depurando este navegador" - e normal,
+   some quando a fila termina. NAO clique em "Cancelar" nessa barra.
+   A aba do Flow tambem nao e mais descartada pelo Chrome para poupar memoria.
+3. Se a grade nao desenhar (aba escondida), a imagem e pega pela resposta de
+   rede do proprio Flow.
+4. A fila fica salva: se o Chrome reiniciar a extensao no meio, ela aparece
+   pausada e voce clica em Continuar.
+5. Conversa com o Claude pela ponte (abaixo). O painel mostra no topo
+   "Ponte octopus.ia: conectada/desligada". Sem a ponte, funciona como antes.
+
+INSTALAR A EXTENSAO
+1. chrome://extensions -> remova a versao antiga (ou substitua os arquivos
+   da pasta e clique no botao de recarregar da extensao).
+2. "Carregar sem compactacao" -> escolha a pasta Flow-Imagens.
+3. Recarregue a guia do projeto do Flow (F5).
+
+INSTALAR A PONTE (para o Claude mandar prompts sozinho)
+1. Copie a pasta ponte-flow para C:\Users\VOCE\octopus-ia\pontes\flow
+2. No terminal, dentro dela:   pip install -r requirements.txt
+3. Ligue no Claude Code:
+     claude mcp add flow --scope user -- python C:\Users\VOCE\octopus-ia\pontes\flow\servidor_mcp.py
+4. Abra o Claude Code, digite /mcp e confira "flow" conectado.
+5. Com o Chrome aberto num projeto do Flow, o painel da extensao deve mostrar
+   "Ponte octopus.ia: conectada" em ate 3 segundos.
+
+COMO USAR
+  No Claude Code: "gera no Flow as imagens das cenas deste roteiro"
+  -> o Claude monta os prompts, chama flow_gerar_imagens, a extensao envia
+     um por um e cada imagem vai para <pasta do video>\06-imagens\flow\.
+  Ferramentas: flow_gerar_imagens, flow_status, flow_cancelar.
+
+OBSERVACOES
+- A ponte so existe enquanto o Claude Code esta aberto. Fechou o Claude, a
+  extensao volta ao modo manual sozinha.
+- Duas janelas do Claude Code ao mesmo tempo: so a primeira fica com a ponte.
+- Os intervalos (lote, pausa entre lotes, entre prompts) usados pela ponte sao
+  os ultimos que voce salvou no painel.

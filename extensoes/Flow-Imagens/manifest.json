@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "Flow Imagens",
+  "version": "1.5.0",
+  "description": "Envia prompts de imagem no Google Flow, baixa sozinho, roda em segundo plano e conversa com o Claude (octopus.ia).",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "tabs",
+    "scripting",
+    "debugger",
+    "downloads",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://labs.google/*",
+    "https://flow.google/*",
+    "https://flow.google.com/*",
+    "https://flow-content.google/*",
+    "https://*.googleusercontent.com/*",
+    "http://127.0.0.1:8765/*"
+  ],
+  "action": {
+    "default_title": "Abrir Flow Imagens"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://labs.google/*",
+        "https://flow.google/*",
+        "https://flow.google.com/*"
+      ],
+      "js": [
+        "interceptor.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://labs.google/*",
+        "https://flow.google/*",
+        "https://flow.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "interceptor.js"
+      ],
+      "matches": [
+        "https://labs.google/*",
+        "https://flow.google/*",
+        "https://flow.google.com/*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+octopus.ia - ponte "imagens-abertas"
+====================================
+
+O QUE FAZ
+Busca fotos e imagens livres para canal monetizado (dominio publico, CC0,
+CC BY, CC BY-SA) em 6 fontes, baixa em alta para a pasta do video e
+anota os creditos. Fontes com licenca "nao comercial" (NC) ou "sem
+alteracao" (ND) sao descartadas automaticamente.
+
+  wikimedia    universidades, cientistas, lugares, historia
+  nasa         espaco, Terra, ciencia (dominio publico)
+  met          arte antiga, Egito, pinturas antigas (Met Museum)
+  artic        pinturas e gravuras (Art Institute of Chicago)
+  openverse    agrega Flickr e museus (so uso comercial)
+  smithsonian  museus dos EUA (precisa chave gratis, opcional)
+
+INSTALAR (uma vez)
+1. Coloque esta pasta em:  C:\Users\VOCE\octopus-ia\pontes\imagens-abertas
+2. Abra o terminal nessa pasta e rode:
+     pip install -r requirements.txt
+3. Copie config.exemplo.json para config.json (a chave do Smithsonian e opcional).
+4. Teste sem o Claude:
+     python testar.py "Cornell University"
+   Deve aparecer "ok" na frente da maioria das fontes.
+5. Ligue no Claude Code:
+     claude mcp add imagens-abertas --scope user -- python C:\Users\VOCE\octopus-ia\pontes\imagens-abertas\servidor_mcp.py
+6. Abra o Claude Code e digite /mcp  -> "imagens-abertas" deve aparecer conectado.
+
+COMO USAR (no Claude Code)
+  "busca imagens da Cornell University para a cena 3"
+  -> o Claude busca, olha as previas, escolhe e baixa para
+     <pasta do video>\06-imagens\abertas\cena03_....jpg
+  "me da os creditos das imagens deste video"
+  -> bloco "Image credits" pronto para colar no fim da descricao
+     (so aparecem as CC BY / CC BY-SA, que exigem credito)
+
+FERRAMENTAS
+  buscar_imagens(consulta, fontes_escolhidas, por_fonte)
+  baixar_imagens(ids, pasta_video, cena)
+  creditos_video(pasta_video)
+
+OBSERVACOES
+- Busque em ingles e com termos concretos ("Apollo 11 Moon", nao "espaco").
+- Muitas buscas seguidas na Wikimedia podem dar erro 429: o buscador
+  espera e tenta de novo sozinho.
+- Foto de pessoa real (cientista, pesquisador) de licenca livre pode ser
+  usada, mas evite dar a entender que a pessoa apoia o canal.

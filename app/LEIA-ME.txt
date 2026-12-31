@@ -1,0 +1,37 @@
+octopus.ia - o app
+==================
+
+ABRIR
+  Duplo clique em "Abrir octopus.ia.bat" (na pasta octopus-ia).
+  Na primeira vez ele cria o atalho "octopus.ia" na Area de Trabalho.
+  Abre uma janela minimizada "octopus.ia (nao feche esta janela)": e o motor do app.
+  Pode minimizar; fechar ela desliga o app.
+
+COMO USAR
+  1. Escolha o canal e clique em "+ Novo video" (titulo em ingles).
+  2. Roteiro: cole o seu roteiro (ou escolha um .txt) e salve. O prompt da musica sai sozinho.
+     O roteiro aparece com o botao "Copiar roteiro" para colar na ElevenLabs.
+  3. Audio: arraste o MP3 da narracao.
+  4. Musica: copie o prompt, gere a musica e arraste o arquivo.
+  5. Edicao: "Editar video" no piloto automatico. A barra mostra a % feita,
+     quanto tempo ja foi, quanto falta e a hora prevista, contando ao vivo.
+  6. Final: assiste ali mesmo e "Abrir pasta para publicar".
+  7. Descricao e Thumbs: depois do video pronto.
+
+  "Limpar conversa" = o antigo /clear (nada se perde).
+  "Parar" interrompe o que o Claude estiver fazendo.
+
+ONDE FICA TUDO
+  octopus-ia\videos\<AAAA-MM-DD - Titulo>\   (um por video)
+  octopus-ia\app\canais.json                 (seus canais; criado a partir do canais.exemplo.json)
+
+OBS
+  - Usa o Claude Code por baixo, com a sua assinatura (sem custo extra).
+  - Cada mensagem liga o Claude e os bracos (Flow, imagens, thumbs, earshot);
+    a primeira resposta pode levar uns segundos a mais.
+  - O Chrome precisa estar aberto e logado no Flow quando a edicao gerar imagens.
+
+STOCK
+  Clipes e fotos vem da Envato e do Storyblocks (conectores do Claude). O Claude busca nos dois, escolhe
+  o melhor para cada cena e baixa sozinho, sem esperar voce. Cada arquivo fica guardado em octopus-ia\biblioteca-footage.
+  Pixabay e Pexels sairam. Musica: prompt para o Flow Music.
